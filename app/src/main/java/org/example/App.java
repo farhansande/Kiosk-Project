@@ -7,6 +7,7 @@ import java.sql.SQLException;
 import javafx.application.Application;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
+import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
@@ -18,6 +19,7 @@ public class App extends Application {
         VBox root = new VBox();
         root.setPadding(new Insets(5));
         Label title = new Label("JavaFX");
+        Button button = new Button
         Label mysql;
 
 
@@ -34,5 +36,5 @@ public class App extends Application {
         primaryStage.setScene(new Scene(root, 400, 200));
         primaryStage.setTitle("JavaFX");
         primaryStage.show();
-
+    }
 }
