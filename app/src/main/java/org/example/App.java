@@ -19,9 +19,8 @@ public class App extends Application {
         VBox root = new VBox();
         root.setPadding(new Insets(5));
         Label title = new Label("JavaFX");
-        Button button1 = new Button("Eat In");
-        Button button2 = new Button("Takeout");
-        Label mysql;
+        Button button = new Button();
+ ;       Label mysql;
 
 
         /* try {
@@ -33,22 +32,10 @@ public class App extends Application {
         }*/
 
         // root.getChildren().addAll(title, mysql); temp doing this cuz sql shit isnt connected
-        root.getChildren().addAll(title,button1,button2);
+
 
         primaryStage.setScene(new Scene(root, 400, 200));
         primaryStage.setTitle("JavaFX");
         primaryStage.show();
-
-        button1.setOnAction(e ->{
-            VBox box = new VBox();
-            box.setPadding(new Insets(5));
-            Label title2 = new Label("Menu");
-
-            primaryStage.setScene(new Scene(box, 400, 200));
-            primaryStage.setTitle("Menu");
-            primaryStage.show();
-        });
-
-
     }
 }
