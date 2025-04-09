@@ -19,22 +19,36 @@ public class App extends Application {
         VBox root = new VBox();
         root.setPadding(new Insets(5));
         Label title = new Label("JavaFX");
-        Button button = new Button
+        Button button1 = new Button("Eat In");
+        Button button2 = new Button("Takeout");
         Label mysql;
 
 
-        try {
-            Connection conn = DriverManager.getConnection("jdbc:mysql://localhost/LordOfTheRings?user=python&password=$tarWar$&useSSL=false&allowPublicKeyRetrieval=true");
-            mysql = new Label("Driver found and connected");
+        /* try {
+             Connection conn = DriverManager.getConnection("jdbc:mysql://localhost/LordOfTheRings?user=python&password=$tarWar$&useSSL=false&allowPublicKeyRetrieval=true");
+             mysql = new Label("Driver found and connected");
 
         } catch (SQLException e) {
             mysql = new Label("An error has occurred: " + e.getMessage());
-        }
+        }*/
 
-        root.getChildren().addAll(title, mysql);
+        // root.getChildren().addAll(title, mysql); temp doing this cuz sql shit isnt connected
+        root.getChildren().addAll(title,button1,button2);
 
         primaryStage.setScene(new Scene(root, 400, 200));
         primaryStage.setTitle("JavaFX");
         primaryStage.show();
+
+        button1.setOnAction(e ->{
+            VBox box = new VBox();
+            box.setPadding(new Insets(5));
+            Label title2 = new Label("Menu");
+
+            primaryStage.setScene(new Scene(box, 400, 200));
+            primaryStage.setTitle("Menu");
+            primaryStage.show();
+        });
+
+
     }
 }
