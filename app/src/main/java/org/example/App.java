@@ -1,10 +1,12 @@
 package org.example;
 
+import java.net.URL;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
 import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -32,10 +34,11 @@ public class App extends Application {
         }*/
 
         // root.getChildren().addAll(title, mysql); temp doing this cuz sql shit isnt connected
-
-
-        primaryStage.setScene(new Scene(root, 400, 200));
-        primaryStage.setTitle("JavaFX");
-        primaryStage.show();
+        Stage stage = new Stage();
+        URL url = App.class.getResource( "/" + "Homepage.fxml");
+        FXMLLoader loader = new FXMLLoader(url);
+        Scene scene = new Scene(loader.load());
+        stage.setScene(scene);
+        stage.show();
     }
 }

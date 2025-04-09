@@ -11,6 +11,11 @@
             fx:controller="HomepageController"
             prefHeight="400.0" prefWidth="600.0">
 
+    <VBox>
+        <Label text="Nyom Nyom!" />
+        <Button fx:id="EatIn" text="Eat with the mandem" onAction="#CreateOrder"/>
+        <Button fx:id="Takeout" text="Lonely eating at home" onAction="#CreateTakeoutOrder"/>
 
+    </VBox>
 
 </AnchorPane>
