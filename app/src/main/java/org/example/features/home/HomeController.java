@@ -9,7 +9,9 @@ import org.example.router.SceneRouter;
 public class HomeController {
 
   @FXML private Label welcomeLabel;
-  @FXML public Label itemCountLabel;
+  @FXML public Label Options;
+  @FXML private Button takeoutButton;
+  @FXML private Button eatinButton;
   @FXML private Button checkoutButton;
 
   private final HomeModel model = new HomeModel();
@@ -26,6 +28,15 @@ public class HomeController {
     checkoutButton.setStyle(
         "-fx-background-color: #FF0000; -fx-text-fill: #FFFFFF; -fx-font-size: 16px;");
     SceneRouter.goToCheckoutPage();
+  }
+
+  @FXML
+  public void goToOrderPage(ActionEvent actionEvent) {
+    System.out.println("Takeout/Eat-in button clicked");
+
+    takeoutButton.setStyle(
+        "-fx-background-color: #FF0000; -fx-text-fill: #FFFFFF; -fx-font-size: 16px;");
+    SceneRouter.goToOrderPage();
   }
 
 }

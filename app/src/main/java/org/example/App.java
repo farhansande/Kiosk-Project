@@ -10,6 +10,7 @@ import javafx.scene.Scene;
 import javafx.scene.control.Label;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
+import org.example.router.SceneRouter;
 
 public class App extends Application {
     @Override
@@ -21,7 +22,7 @@ public class App extends Application {
         Label mysql;
 
 
-        try {
+        /* try {
             Connection conn = DriverManager.getConnection("jdbc:mysql://localhost/LordOfTheRings?user=python&password=$tarWar$&useSSL=false&allowPublicKeyRetrieval=true");
             mysql = new Label("Driver found and connected");
 
@@ -29,10 +30,12 @@ public class App extends Application {
             mysql = new Label("An error has occurred: " + e.getMessage());
         }
 
-        root.getChildren().addAll(title, mysql);
+        root.getChildren().addAll(title, mysql); */
 
         primaryStage.setScene(new Scene(root, 400, 200));
         primaryStage.setTitle("JavaFX");
         primaryStage.show();
-
+        SceneRouter.setStage(primaryStage);
+        SceneRouter.goToHomePage();
+    }
 }

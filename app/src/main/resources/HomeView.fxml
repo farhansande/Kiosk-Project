@@ -15,22 +15,25 @@
           AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" style="-fx-padding: 100; -fx-margin: 10">
 
         <!-- Header -->
-        <Label text="Welcome Home"
+        <Label text="Welcome!"
                 fx:id="welcomeLabel"
                style="-fx-font-size: 24px; -fx-font-weight: bold;" />
 
-        <Label fx:id="itemCountLabel"
-               text="You have 0 items in your cart."
+        <Label fx:id="Options"
+               text="Please choose one of the options"
                style="-fx-font-size: 18px;" />
-        <!-- Body -->
-        <Label text="This is your home screen."
-               style="-fx-font-size: 16px;" />
 
         <!-- Button -->
-        <Button text="Go to Checkout"
-                fx:id="checkoutButton"
-                style="-fx-padding: 10 20; -fx-font-size: 14px; -fx-background-color: #4CAF50; -fx-text-fill: white;"
-                onAction="#goToCheckoutPage"/>
+        <Button text = "Eat in"
+                fx:id="eatinButton"
+                style = "-fx-padding: 10 20; -fx-font-size: 15px; -fx-background-color: red; -fx-text-fill: white; -fx-opacity: 0.6;"
+                onAction="#goToOrderPage"
+                />
+
+        <Button text="Takeout"
+                fx:id="takeoutButton"
+                style="-fx-padding: 10 20; -fx-font-size: 14px; -fx-background-color: green; -fx-text-fill: white; -fx-opacity: 0.6"
+                onAction="#goToOrderPage"/>
 
     </VBox>
 
