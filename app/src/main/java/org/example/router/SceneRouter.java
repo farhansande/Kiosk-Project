@@ -7,7 +7,10 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class SceneRouter {
+public class
+
+
+SceneRouter {
   private static Stage stage;
   private static KioskPage currentPage;
 
