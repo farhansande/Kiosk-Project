@@ -114,6 +114,8 @@ public class SceneRouter {
     MENU("MenuView.fxml"),
     /** Checkout kiosk page. */
     CHECKOUT("CheckoutView.fxml"),
+    /** Receipt kiosk page. */
+    RECEIPT("ReceiptView.fxml"),
     /** Dashboard kiosk page. */
     DASHBOARD("DashboardView.fxml"),
     // Product description page
