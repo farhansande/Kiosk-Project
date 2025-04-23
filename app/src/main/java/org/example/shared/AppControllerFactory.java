@@ -52,6 +52,8 @@ public class AppControllerFactory implements Callback<Class<?>, Object> {
           new MenuController(new MenuModel(), getProductRepository(), sceneRouter, orderService);
       case "CheckoutController" -> new CheckoutController(orderService, sceneRouter);
       case "ProductDetailsController" -> new ProductDetailsController(orderService, sceneRouter);
+      case "ReceiptController" ->
+          new ReceiptController(orderService.saveOrderAndClear(), sceneRouter);
       default -> {
         try {
           yield controllerClass

@@ -101,6 +101,12 @@ public class SceneRouter {
         e.printStackTrace();
     }
 }
+
+public void goToReceiptPage() {
+  goTo(KioskPage.RECEIPT);
+}
+
+
   /**
    * Enum representing the different pages in the kiosk application. Each enum constant corresponds
    * to a specific FXML file.
