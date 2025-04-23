@@ -10,7 +10,7 @@ import org.example.features.product.Product;
  */
 public class OrderService {
 
-  private Order order;
+  private final Order order;
   private final CrudRepository<Order> repository;
 
   /**
@@ -51,24 +51,18 @@ public class OrderService {
   }
 
   /** Clear items. */
-  public void clear() {
-    this.order = new Order();
+  public void clearItems() {
+    this.order.clearItems();
   }
 
   /**
    * Saves the order to the database. If an error occurs during saving, it prints an error message.
    */
-  public Order saveOrderAndClear() {
+  public void saveOrder() {
     try {
-      System.out.println("Order Unsaved: " + order);
-      var s = this.repository.save(order).orElseThrow();
-      this.clear();
-      System.out.println("Order saved successfully: " + s);
-
-      return s;
+      this.repository.save(order);
     } catch (Exception e) {
       System.err.println("Error saving order: " + e.getLocalizedMessage());
-      throw new RuntimeException("Failed to save order");
     }
   }
 }
