@@ -6,15 +6,35 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
+<?import javafx.scene.image.ImageView?>
 <AnchorPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.features.menu.MenuSubController"
             prefHeight="400.0" prefWidth="600.0">
 
-    <VBox spacing="20" alignment="CENTER" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
-          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" style="-fx-padding: 100; -fx-margin: 10">
+    <VBox spacing="20" alignment="TOP_CENTER" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" style="-fx-padding: 20; -fx-margin: 10">
         <!-- Header -->
-        <Label text="Adi is gay!"
+        <Label text = "Menu"
                style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+
+        <Button
+                text = "ItemName"
+                fx:id = "itemButton1"
+                style="-fx-padding: 10 20; -fx-font-size: 14px; -fx-background-color: green; -fx-text-fill: white; -fx-opacity: 0.7;"
+                onAction="#goToSubCategoryPage" />
+
+        <Button
+                text = "ItemName"
+                fx:id = "itemButton2"
+                style="-fx-padding: 10 20; -fx-font-size: 14px; -fx-background-color: green; -fx-text-fill: white; -fx-opacity: 0.7;"
+                onAction="#goToSubCategoryPage" />
+
+        <Button
+                text = "ItemName"
+                fx:id = "itemButton3"
+                style="-fx-padding: 10 20; -fx-font-size: 14px; -fx-background-color: green; -fx-text-fill: white; -fx-opacity: 0.7;"
+                onAction="#goToSubCategoryPage" />
 
     </VBox>
 

@@ -56,12 +56,15 @@ SceneRouter {
     goTo(KioskPage.CHECKOUT);
   }
 
+  public static void goToSubCategoryPage(){ goTo(KioskPage.SUBCATEGORY); }
+
 
   public enum KioskPage {
     HOME("HomeView.fxml"),
     ORDER("OrderView.fxml"),
     CHECKOUT("CheckoutView.fxml"),
-    DASHBOARD("DashboardView.fxml");
+    DASHBOARD("DashboardView.fxml"),
+    SUBCATEGORY("SubCategoryMenu.fxml");
 
     private final String value;
 
