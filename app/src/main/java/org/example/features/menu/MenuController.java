@@ -236,6 +236,10 @@ public class MenuController {
     sceneRouter.goToHomePage();
   }
 
+  public void goToHelpPage(){sceneRouter.goToHelpView();}
+
+
+
   public List<Product> getMenuItems() {
     return allProducts;
   }
