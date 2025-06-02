@@ -67,5 +67,5 @@
                   AnchorPane.topAnchor="20"
                   AnchorPane.rightAnchor="30"
                   layoutX="30" layoutY="30"
-                  style="-fx-background-color: #444; -fx-text-fill: white;" />
+                  style="-fx-font-size: 20px; -fx-background-color: #444; -fx-text-fill: white;" />
 </AnchorPane>
