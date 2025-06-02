@@ -51,20 +51,24 @@
 .combo-box {
     -fx-background-color: -fx-color-muted;
     -fx-text-fill: -fx-text-primary;
+    -fx-font-size: 16px; /* <-- Add this */
 }
 
 .combo-box .text {
     -fx-fill: -fx-text-primary;
+    -fx-font-size: 16px; /* <-- Add this */
 }
 
 .combo-box .list-cell {
     -fx-text-fill: -fx-text-primary;
     -fx-background-color: -fx-color-muted;
+    -fx-font-size: 16px; /* <-- Add this */
 }
 
 .combo-box .list-view {
     -fx-control-inner-background: -fx-color-muted;
 }
+
 
 /* --- TableView Modern Styling --- */
 
